@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.dec
+*_decoded/
+*_encoded/
+*.log
+summary.txt

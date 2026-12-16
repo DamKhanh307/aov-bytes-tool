@@ -1,0 +1,8 @@
+# Giải mã 1 file
+python aov_bytes_tool.py decrypt Menu.xml -o Menu.xml.dec
+
+# Giải mã cả thư mục có kiểm tra roundtrip
+python aov_bytes_tool.py decrypt /sdcard/AOV_UNPACKED -o /sdcard/AOV_DECODED --verify
+
+# Mã hóa lại sau khi chỉnh sửa
+python aov_bytes_tool.py encrypt /sdcard/AOV_DECODED -o /sdcard/AOV_REPACKED
